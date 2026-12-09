@@ -212,7 +212,7 @@ const entriesList = await entriesResponse.json()`
       </li>
 
       <li>
-        <a href='https://ravencentric.cc/seadex-data-refinement/'
+        <a href='https://ravencentri.cc/seadex-data-refinement/'
           class='font-medium text-blue-600 dark:text-blue-400 hover:underline'>
           SeaDex Data Refinement
         </a>
